@@ -31,6 +31,10 @@
 | 9 | [Hegesztés – áttekintés és ömlesztő eljárások](fejezetek/09-hegesztes-attekintes.md) | Hegesztések felosztása, ív-, gáz-, fedett ívű hegesztés |
 | 10 | [Hegesztés – sajtoló (ellenállás) eljárások](fejezetek/10-hegesztes-sajtolo.md) | ⭐ **Ellenállási ponthegesztés** (rajzzal) |
 | 11 | [Anyag- és technológiaválasztás](fejezetek/11-anyagvalasztas.md) | ⭐ **Anyagválasztás menete** (pl. kovácssüllyeszték) |
+| 12 | [Képlékenyalakítás alapjai](fejezetek/12-keplekenyalakitas-alapjai.md) | Meleg/hideg alakítás, szálirány, folyási feltétel, FLD |
+| 13 | [Térfogatalakítás (kovácsolás, hengerlés, folyatás, húzás)](fejezetek/13-terfogatalakitas.md) | Süllyesztékes kovácsolás lépései, Mannesmann, sajtolás |
+| 14 | [Lemezalakítás](fejezetek/14-lemezalakitas.md) | Kivágás, mélyhúzás, ráncgátló, szuperképlékenység, hidroforming |
+| 15 | [Alakítógépek](fejezetek/15-alakitogepek.md) | Energia / löket / erő karakterisztikájú gépek |
 
 ---
 
