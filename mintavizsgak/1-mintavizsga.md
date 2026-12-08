@@ -169,9 +169,9 @@ A listából: **20MnCr5** vagy **17NiCrMo6-4** (alternatíva: **17Cr3, 10NiCr5-4
 
 **Betétedzés (cementálás) + edzés + alacsony megeresztés:**
 
-![Hőkezelési diagram – nemesítés/betétedzés sémája](../abrak/hokezelesi-diagram.svg)
+![Cementálás (betétedzés) diagram](../abrak/hokezeles-cementalas.svg)
 
-A fogaskerékhez a diagram így módosul (ezt rajzold):
+A diagram szakaszai (ezt rajzold):
 1. **Cementálás:** hosszú **hőntartás** ausztenites hőmérsékleten (~900–930 °C) **szénleadó közegben** → a felszín szénben dúsul (~0,8% C).
 2. **Edzés:** gyors hűtés → a **szénben dús felület martenzites** (kemény), a mag alacsony C → szívós marad.
 3. **Alacsony megeresztés** (~180–200 °C): a felületi feszültség oldása, a keménység megtartásával.
@@ -201,9 +201,9 @@ A listából: **X37CrMoV5-1** vagy **X40CrMoV5-1** (H11/H13 típus); nagyobb ig�
 
 ### 5.5 A javasolt hőkezelés T–t diagramja (5 p)
 
-**Nemesítés = edzés + (magas) megeresztés:**
+**Nemesítés = edzés + (magas, kétszeri) megeresztés:**
 
-![Hőkezelési diagram – nemesítés](../abrak/hokezelesi-diagram.svg)
+![Melegmunka-szerszámacél diagram (kétszeri megeresztés)](../abrak/hokezeles-melegmunka.svg)
 
 Ezt rajzold (és jelöld az A₁ = 723 °C vonalat, a tengelyeket T és t):
 1. **Hevítés + hőntartás** az A₃/A₁ fölé (~1000–1030 °C a nagyötvözött szerszámacélnál) → teljes **ausztenitesítés**.

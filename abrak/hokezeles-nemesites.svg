@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="740" height="440" fill="#ffffff"/>
+  <text x="370" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">Nemesítés (edzés + MAGAS megeresztés) – pl. hajtórúd</text>
+  <text x="370" y="45" text-anchor="middle" font-size="11" fill="#555">nemesíthető acél: jó szilárdság–szívósság kombináció</text>
+
+  <!-- axes -->
+  <line x1="70" y1="400" x2="710" y2="400" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="400" x2="70" y2="70" stroke="#333" stroke-width="2"/>
+  <text x="390" y="432" text-anchor="middle" font-size="13" fill="#333">idő (t)</text>
+  <text x="28" y="235" text-anchor="middle" font-size="13" fill="#333" transform="rotate(-90 28 235)">hőmérséklet (°C)</text>
+
+  <!-- reference lines -->
+  <line x1="70" y1="110" x2="710" y2="110" stroke="#8e44ad" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="76" y="106" font-size="10" fill="#8e44ad">ausztenitesítés ~850 °C (A₃ fölé)</text>
+  <line x1="70" y1="260" x2="710" y2="260" stroke="#d08700" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="76" y="256" font-size="10" fill="#d08700">A₁ = 723 °C</text>
+  <line x1="70" y1="190" x2="710" y2="190" stroke="#1565c0" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="430" y="186" font-size="10" fill="#1565c0">MAGAS megeresztés ~600 °C</text>
+  <line x1="70" y1="370" x2="710" y2="370" stroke="#2e7d32" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="76" y="384" font-size="10" fill="#2e7d32">szobahő</text>
+
+  <!-- EDZÉS -->
+  <polyline points="70,370 180,110 300,110" fill="none" stroke="#c62828" stroke-width="2.5"/>
+  <polyline points="300,110 345,370" fill="none" stroke="#c62828" stroke-width="2.5"/>
+  <text x="185" y="102" font-size="10" fill="#c62828" font-weight="bold">ausztenitesítés + hőntartás</text>
+  <text x="348" y="300" font-size="10" fill="#c62828">edzés (olaj)</text>
+  <text x="348" y="314" font-size="10" fill="#c62828">→ martenzit</text>
+
+  <!-- MEGERESZTÉS 1x magas -->
+  <polyline points="345,370 400,190 540,190 590,370 690,370" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="470" y="178" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="bold">magas megeresztés (1×) ~600 °C</text>
+
+  <line x1="345" y1="70" x2="345" y2="400" stroke="#bbb" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <text x="200" y="62" font-size="11" fill="#c62828" font-weight="bold">EDZÉS</text>
+  <text x="480" y="62" font-size="11" fill="#2e7d32" font-weight="bold">MEGERESZTÉS</text>
+
+  <text x="370" y="420" text-anchor="middle" font-size="10" fill="#999">A magas megeresztés erősen szívósít (a keménység csökken) → kifáradásálló, szívós szövet.</text>
+</svg>

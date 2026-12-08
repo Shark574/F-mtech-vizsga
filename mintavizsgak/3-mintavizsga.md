@@ -142,7 +142,7 @@ A listából: **20MnCr5** vagy **17NiCrMo6-4** (alternatíva: **17Cr3, 10NiCr5-4
 
 **Cementálás + edzés + alacsony megeresztés:**
 
-![Hőkezelési diagram](../abrak/hokezelesi-diagram.svg)
+![Cementálás (betétedzés) diagram](../abrak/hokezeles-cementalas.svg)
 
 Ezt rajzold:
 1. **Cementálás** ~900–930 °C-on, hosszú hőntartás szénleadó közegben → felület ~0,8% C;
@@ -176,7 +176,7 @@ A listából: **X153CrMoV12** (klasszikus nagy Cr-tartalmú, kopásálló hidegm
 
 **Edzés + (alacsony/közepes) megeresztés:**
 
-![Hőkezelési diagram – hidegmunka-szerszámacél](../abrak/hokezelesi-diagram.svg)
+![Hidegmunka-szerszámacél diagram](../abrak/hokezeles-hidegmunka.svg)
 
 Ezt rajzold:
 1. **Hevítés + hőntartás** ausztenitesítési hőmérsékletre (~1000–1050 °C a nagy Cr-os acélnál), lépcsős előmelegítéssel;

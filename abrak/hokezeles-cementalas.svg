@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="760" height="460" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">Cementálás (betétedzés) – pl. fogaskerék</text>
+  <text x="380" y="45" text-anchor="middle" font-size="11" fill="#555">hosszú cementáló hőntartás (szénleadó közeg) → edzés → ALACSONY megeresztés</text>
+
+  <!-- axes -->
+  <line x1="70" y1="420" x2="740" y2="420" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="420" x2="70" y2="70" stroke="#333" stroke-width="2"/>
+  <text x="400" y="452" text-anchor="middle" font-size="13" fill="#333">idő (t)</text>
+  <text x="28" y="245" text-anchor="middle" font-size="13" fill="#333" transform="rotate(-90 28 245)">hőmérséklet (°C)</text>
+
+  <!-- reference lines -->
+  <line x1="70" y1="120" x2="740" y2="120" stroke="#8e44ad" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="76" y="116" font-size="10" fill="#8e44ad">cementálás / ausztenitesítés ~900–930 °C</text>
+  <line x1="70" y1="300" x2="740" y2="300" stroke="#d08700" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="76" y="296" font-size="10" fill="#d08700">A₁ = 723 °C</text>
+  <line x1="70" y1="360" x2="740" y2="360" stroke="#1565c0" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="480" y="356" font-size="10" fill="#1565c0">alacsony megeresztés ~180 °C</text>
+  <line x1="70" y1="390" x2="740" y2="390" stroke="#2e7d32" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="76" y="404" font-size="10" fill="#2e7d32">szobahő</text>
+
+  <!-- heating up -->
+  <polyline points="70,390 180,120" fill="none" stroke="#c62828" stroke-width="2.5"/>
+  <!-- long carburising hold (hosszú plató) -->
+  <line x1="180" y1="120" x2="440" y2="120" stroke="#c62828" stroke-width="2.5"/>
+  <!-- double arrow for long hold -->
+  <line x1="190" y1="135" x2="430" y2="135" stroke="#c62828" stroke-width="1" marker-start="url(#as)" marker-end="url(#as)"/>
+  <text x="310" y="150" text-anchor="middle" font-size="10" fill="#c62828">hosszú cementáló hőntartás (órák) – a FELÜLET szénben dúsul (~0,8% C)</text>
+  <!-- quench (edzés) steep -->
+  <polyline points="440,120 475,390" fill="none" stroke="#c62828" stroke-width="2.5"/>
+  <text x="482" y="300" font-size="10" fill="#c62828" font-weight="bold">EDZÉS</text>
+  <text x="482" y="314" font-size="10" fill="#c62828">(gyors hűtés)</text>
+
+  <!-- low tempering (alacsony megeresztés) -->
+  <polyline points="475,390 520,360 610,360 650,390" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+  <text x="565" y="348" text-anchor="middle" font-size="11" fill="#2e7d32" font-weight="bold">alacsony megeresztés ~180 °C</text>
+  <polyline points="650,390 720,390" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+
+  <!-- result note -->
+  <rect x="520" y="150" width="210" height="70" rx="4" fill="#f4f4f4" stroke="#999"/>
+  <text x="530" y="170" font-size="10" fill="#c62828">FELÜLET: szénben dús → martenzit</text>
+  <text x="530" y="186" font-size="10" fill="#c62828">(kemény, ≥50–60 HRC)</text>
+  <text x="530" y="205" font-size="10" fill="#1565c0">MAG: alacsony C → szívós</text>
+  <text x="530" y="221" font-size="10" fill="#1565c0">(ütésálló)</text>
+
+  <text x="300" y="62" font-size="11" fill="#c62828" font-weight="bold">CEMENTÁLÁS + EDZÉS</text>
+  <text x="590" y="62" font-size="11" fill="#2e7d32" font-weight="bold">MEGERESZTÉS</text>
+
+  <defs>
+    <marker id="as" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,4 L8,1 L8,7 Z" fill="#c62828"/></marker>
+  </defs>
+</svg>

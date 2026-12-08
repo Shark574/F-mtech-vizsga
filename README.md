@@ -91,7 +91,7 @@ A tanár az órán kiemelte, hogy ezek **nagy valószínűséggel vizsgakérdés
 | [Vas–szén állapotábra](abrak/vas-szen-diagram.svg) | kifejtős / alapozás |
 | [Ellenállási ponthegesztés](abrak/ellenallasi-ponthegesztes.svg) | 🅱️ kifejtős (hegesztés rajzzal) |
 | [Kézi (bevont) ívhegesztés](abrak/kezi-ivhegesztes.svg) | 🅱️ kifejtős (hegesztés rajzzal) |
-| [Hőkezelési diagram (nemesítés)](abrak/hokezelesi-diagram.svg) | 🅲 anyagválasztás (hőkezelési diagram) |
+| Hőkezelési diagramok (5 db, anyagonként): [nemesítés](abrak/hokezeles-nemesites.svg) · [melegmunka 2×](abrak/hokezeles-melegmunka.svg) · [cementálás](abrak/hokezeles-cementalas.svg) · [hidegmunka](abrak/hokezeles-hidegmunka.svg) · [gyorsacél](abrak/hokezeles-gyorsacel.svg) | 🅲 anyagválasztás |
 | [Schaeffler-diagram](abrak/schaeffler-diagram.svg) | kifejtős / kis kérdés |
 | [Jominy-próba](abrak/jominy-proba.svg) | átedzhetőség |
 | [Grafitalakok](abrak/grafitalakok.svg) | öntöttvasak |

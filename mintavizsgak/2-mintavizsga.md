@@ -137,7 +137,7 @@ A listából: **41CrMo4** vagy **34CrNiMo6** (alternatíva: **50CrMo4, C60**). K
 
 **Nemesítés (edzés + magas megeresztés)**, a csapágyfelületeken kiegészítő **felületi edzés** (indukciós) a 50 HRC-ért:
 
-![Hőkezelési diagram – nemesítés](../abrak/hokezelesi-diagram.svg)
+![Nemesítés diagram](../abrak/hokezeles-nemesites.svg)
 
 Ezt rajzold:
 1. Hevítés A₃ fölé (~850 °C) + hőntartás → ausztenitesítés;
@@ -170,19 +170,21 @@ A listából: **HS18-0-1** (klasszikus W-gyorsacél) vagy **HS6-5-3-8 / HS10-4-3
 
 ### 5.5 A javasolt hőkezelés T–t diagramja (5 p)
 
-**Gyorsacél hőkezelés = nagyon magas ausztenitesítés → edzés → többszöri magas megeresztés (másodlagos keménység):**
+**Gyorsacél hőkezelés = lépcsős hevítés → nagyon magas ausztenitesítés → (lépcsős) edzés → MÉLYHŰTÉS → HÁROMSZORI megeresztés (másodlagos keménység):**
 
-![Hőkezelési diagram – gyorsacél sémája](../abrak/hokezelesi-diagram.svg)
+![Gyorsacél hőkezelési diagram](../abrak/hokezeles-gyorsacel.svg)
 
-Ezt rajzold (gyorsacélra jellemzően):
-1. **Lépcsős előmelegítés** majd **nagyon magas ausztenitesítés** (~1200–1280 °C!) – hogy a sok karbid oldódjon;
-2. **edzés** (olaj/levegő/sófürdő) → martenzit + sok **maradékausztenit**;
-3. **többszöri (2–3×) megeresztés** ~550–570 °C-on → **másodlagos keménység** (karbidkiválás) + a maradékausztenit martenzitté alakul.
+Ezt rajzold (a gyorsacél speciális, többlépcsős ciklusa):
+1. **Lépcsős (fokozatos) hevítés** – 1-2 **előmelegítő lépcső** (~550 °C, ~850 °C), mert a gyorsacél rossz hővezető és repedékeny → nem szabad hirtelen hevíteni;
+2. **nagyon magas ausztenitesítés** (~1200–1280 °C!), **rövid** hőntartással – hogy a sok W/Mo/V-karbid oldódjon (de a szemcse ne durvuljon);
+3. **edzés közbenső (lépcsős/fokozatos) hűtéssel** (pl. sófürdő, majd levegő) → martenzit + sok **maradékausztenit** (a feszültségrepedés elkerülésére nem hűtünk egyből hidegvízbe);
+4. **mélyhűtés** (~ −80 °C alá) → a **maradékausztenit** nagy részét martenzitté alakítja (méretstabilitás, nagyobb keménység);
+5. **háromszori megeresztés** ~550–570 °C-on → **másodlagos keménység** (finomkarbid-kiválás) + minden megeresztés a frissen keletkezett (az előzőnél visszamaradt) martenzitet is megereszti.
 
-> 🔑 **A gyorsacél kulcsa a másodlagos keménység:** a magas megeresztéskor finom ötvöző-karbidok (W, Mo, V) válnak ki → a keménység nem csökken, sőt **nő**, és **melegen is megmarad** (ez teszi alkalmassá forgácsolásra). Ezért megy kivételesen **magasra** a megeresztés (más acélnál ez lágyítana).
+> 🔑 **Miért három megeresztés + mélyhűtés?** Minden megeresztéskor a maradékausztenit egy része martenzitté alakul (hűléskor), amit a **következő** megeresztés ereszt meg → így lesz a végén tiszta, megeresztett, feszültségmentes szövet. A **mélyhűtés** ezt segíti (már edzés után sok ausztenitet alakít át). A másodlagos keménység (W/Mo/V-karbidok kiválása) adja a **melegkeménységet** – ezért marad éles a kés forgácsoláskor is.
 
 ### 5.6 A gyártási folyamat vázlata (2 p)
-Gyorsacél rúd → darabolás → (lágyított állapotban) **forgácsolás/köszörülés** az él kialakítása → **hőkezelés** (ausztenitesítés + edzés + többszöri megeresztés) → **élköszörülés** (végső geometria) → esetleg **bevonatolás** (TiN/TiAlN a kopásállóságért) → ellenőrzés.
+Gyorsacél rúd → darabolás → (lágyított állapotban) **forgácsolás/köszörülés** az él kialakítása → **hőkezelés** (lépcsős hevítés + magas ausztenitesítés + edzés + mélyhűtés + háromszori megeresztés) → **élköszörülés** (végső geometria) → esetleg **bevonatolás** (TiN/TiAlN a kopásállóságért) → ellenőrzés.
 
 ---
 

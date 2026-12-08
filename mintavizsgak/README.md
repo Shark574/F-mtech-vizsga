@@ -52,7 +52,17 @@ A tipikus alkatrész–anyag–hőkezelés párosítások:
 | **Kivágó/vágó szerszám** (kopás, kvázi-statikus) | hidegmunka-szerszámacél (X153CrMoV12) | **edzés + alacsony megeresztés** |
 | **Esztergakés** (meleg él) | gyorsacél (HS18-0-1) | **nagyon magas ausztenitesítés + többszöri megeresztés** (másodlagos keménység) |
 
-> 💡 **A diagramot mindig rajzold fel**, és jelöld rajta: a tengelyeket (T, t), az **A₁ = 723 °C** vonalat, az ausztenitesítési hőmérsékletet, az edzés (gyors hűtés) és a megeresztés szakaszt. Minta: [hőkezelési diagram](../abrak/hokezelesi-diagram.svg).
+> 💡 **A diagramot mindig rajzold fel**, és jelöld rajta: a tengelyeket (T, t), az **A₁ = 723 °C** vonalat, az ausztenitesítési hőmérsékletet, az edzés (gyors hűtés) és a megeresztés szakaszt.
+
+> ⚠️ **Fontos: a diagram anyagonként MÁS!** Nem ugyanaz a nemesítés, a cementálás és a gyorsacél ciklusa. A konkrét diagramok:
+
+| Hőkezelés | Alkatrész | Diagram |
+|-----------|-----------|---------|
+| **Nemesítés** (edzés + 1× magas megeresztés) | hajtórúd, tengely | [hokezeles-nemesites.svg](../abrak/hokezeles-nemesites.svg) |
+| **Nemesítés 2× megeresztéssel** | melegmunka-szerszám (kovácssüllyeszték) | [hokezeles-melegmunka.svg](../abrak/hokezeles-melegmunka.svg) |
+| **Cementálás (betétedzés)** | fogaskerék | [hokezeles-cementalas.svg](../abrak/hokezeles-cementalas.svg) |
+| **Edzés + alacsony megeresztés** | hidegmunka-szerszám (kivágó) | [hokezeles-hidegmunka.svg](../abrak/hokezeles-hidegmunka.svg) |
+| **Gyorsacél** (lépcsős hevítés + mélyhűtés + 3× megeresztés) | esztergakés | [hokezeles-gyorsacel.svg](../abrak/hokezeles-gyorsacel.svg) |
 
 ---
 
@@ -66,7 +76,7 @@ A tipikus alkatrész–anyag–hőkezelés párosítások:
 | [MIG/MAG hegesztés](../abrak/gmaw-hegesztes.svg) | 2. minta, 3. rész |
 | [Mélyhúzás](../abrak/melyhuzas.svg) | 3. minta, 2. rész |
 | [Gázhegesztés (bal/jobb)](../abrak/gazhegesztes.svg) | 3. minta, 3. rész |
-| [Hőkezelési diagram](../abrak/hokezelesi-diagram.svg) | minden 4. és 5. rész |
+| Hőkezelési diagramok (anyagonként külön) | lásd a fenti ⚠️ táblázatot |
 
 ---
 

@@ -9,16 +9,26 @@
 
 ## 🔑 A hőkezelési diagram, amit rajzolnod kell
 
-A legtöbb szerkezeti/szerszám-alkatrésznél a **nemesítés** (edzés + megeresztés) a megoldás. Ezt a hőmérséklet–idő diagramot kell tudnod kézzel felrajzolni:
+A leggyakoribb a **nemesítés** (edzés + magas megeresztés). Ezt a hőmérséklet–idő diagramot kell tudnod kézzel felrajzolni:
 
-![Hőkezelési diagram – nemesítés](../abrak/hokezelesi-diagram.svg)
+![Nemesítés diagram](../abrak/hokezeles-nemesites.svg)
 
 **A diagram elemei (ezt rajzold):**
-1. **Hevítés** az A₃/A₁ vonal fölé (~850–900 °C) + **hőntartás** → teljes **ausztenitesítés**.
+1. **Hevítés** az A₃/A₁ vonal fölé (~850 °C) + **hőntartás** → teljes **ausztenitesítés**.
 2. **EDZÉS:** meredek, gyors **hűtés** (víz/olaj) → **martenzit**.
 3. **MEGERESZTÉS:** újrahevítés **A₁ alá** + hőntartás, majd lassú hűtés → szívós, megeresztett szövet.
 
 > 🔑 **Mindig jelöld a diagramon:** az **A₁ = 723 °C** vonalat, az **ausztenitesítési hőmérsékletet** (A₃/A₁ fölé), a gyors (edzés) és a lassú (megeresztés utáni) hűtést. A tengelyek: **y = hőmérséklet, x = idő**.
+
+> ⚠️ **De vigyázz: a hőkezelés anyagonként MÁS!** Ne ugyanazt rajzold minden feladatnál. A öt tipikus diagram:
+
+| Hőkezelés | Alkatrész | Jellegzetesség | Diagram |
+|-----------|-----------|----------------|---------|
+| **Nemesítés** | hajtórúd, tengely | edzés + **1× magas** megeresztés | [ábra](../abrak/hokezeles-nemesites.svg) |
+| **Nemesítés 2×** | melegmunka-szerszám | edzés + **kétszeri** magas megeresztés | [ábra](../abrak/hokezeles-melegmunka.svg) |
+| **Cementálás** | fogaskerék | **hosszú** cementáló hőntartás + edzés + **alacsony** megeresztés | [ábra](../abrak/hokezeles-cementalas.svg) |
+| **Hidegmunka-szerszám** | kivágó/vágó szerszám | edzés + **alacsony** megeresztés (keménység marad) | [ábra](../abrak/hokezeles-hidegmunka.svg) |
+| **Gyorsacél** | esztergakés | **lépcsős hevítés** + magas ausztenitesítés + **mélyhűtés** + **3× megeresztés** | [ábra](../abrak/hokezeles-gyorsacel.svg) |
 
 ---
 
