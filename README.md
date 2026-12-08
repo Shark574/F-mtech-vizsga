@@ -25,11 +25,14 @@ A vizsga **három részből** áll. Minden részhez külön, célzott felkészí
 
 👉 **[Mintavizsgák áttekintése + visszatérő (biztos) kérdések](mintavizsgak/README.md)**
 
-| Mintavizsga | Technológia | Hegesztés | Anyagválasztás 1 | Anyagválasztás 2 |
-|-------------|-------------|-----------|------------------|------------------|
+| Vizsga | Technológia | Hegesztés | Anyagválasztás 1 | Anyagválasztás 2 |
+|--------|-------------|-----------|------------------|------------------|
+| 🎯 [**ÉLES VIZSGA**](mintavizsgak/eles-vizsga.md) | Nyírás/kivágás | Kézi ívhegesztés | Hengeres fogaskerék | Kovácssüllyeszték ⭐ |
 | [**1.**](mintavizsgak/1-mintavizsga.md) | Kivágás/lyukasztás | Kézi ívhegesztés | Hengeres fogaskerék | Kovácssüllyeszték ⭐ |
 | [**2.**](mintavizsgak/2-mintavizsga.md) | Direkt sajtolás | MIG/MAG | Hajtórúd | Esztergakés (gyorsacél) |
 | [**3.**](mintavizsgak/3-mintavizsga.md) | Mélyhúzás | Gázhegesztés | Kúpfogaskerék | Kivágó szerszám |
+
+> 🎯 Az **[ÉLES VIZSGA](mintavizsgak/eles-vizsga.md)** egy valós, megírt vizsga teljes kidolgozása – ezzel érdemes kezdeni!
 
 > 💡 A [mintavizsgák áttekintőjében](mintavizsgak/README.md) kigyűjtöttem a **visszatérő elemeket** – amik mindhárom vizsgában szerepelnek, tehát szinte biztos kérdések (nagyolvasztó-reakció, acéljelölések, átedzhetőség, az anyag–hőkezelés párosítások).
 

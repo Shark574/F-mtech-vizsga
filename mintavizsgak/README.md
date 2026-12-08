@@ -4,11 +4,14 @@
 
 Három **hivatalos angol mintavizsga** teljes, lépésről lépésre kidolgozott **magyar** megoldása. Mindegyik 100 pontos, azonos felépítéssel.
 
-| Mintavizsga | 2. Technológia | 3. Hegesztés | 4. Anyagválasztás | 5. Anyagválasztás |
-|-------------|----------------|--------------|-------------------|-------------------|
+| Vizsga | 2. Technológia | 3. Hegesztés | 4. Anyagválasztás | 5. Anyagválasztás |
+|--------|----------------|--------------|-------------------|-------------------|
+| 🎯 [**ÉLES VIZSGA**](eles-vizsga.md) | Nyírás/kivágás | Kézi (bevont) ívhegesztés | Hengeres fogaskerék | Kovácssüllyeszték ⭐ |
 | [**1.**](1-mintavizsga.md) | Kivágás/lyukasztás | Kézi (bevont) ívhegesztés | Hengeres fogaskerék | Kovácssüllyeszték ⭐ |
 | [**2.**](2-mintavizsga.md) | Direkt sajtolás | MIG/MAG (GMAW) | Hajtórúd | Esztergakés (gyorsacél) |
 | [**3.**](3-mintavizsga.md) | Mélyhúzás | Láng- (gáz-) hegesztés | Kúpfogaskerék | Kivágó szerszám |
+
+> 🎯 Az **[ÉLES VIZSGA](eles-vizsga.md)** egy valós, megírt vizsga kidolgozása – érdemes ezzel kezdeni, mert ez mutatja meg legjobban a tényleges szintet és kérdéstípusokat.
 
 ---
 
