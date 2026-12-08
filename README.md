@@ -19,6 +19,22 @@ A vizsga **három részből** áll. Minden részhez külön, célzott felkészí
 
 ---
 
+## 🏆 KIDOLGOZOTT MINTAVIZSGÁK (a legfontosabb anyag!)
+
+**3 hivatalos mintavizsga teljes, lépésről lépésre kidolgozott magyar megoldása** – pontszámokkal, ábrákkal. Ez a leghatékonyabb gyakorlás, mert pontosan ilyen lesz a vizsga.
+
+👉 **[Mintavizsgák áttekintése + visszatérő (biztos) kérdések](mintavizsgak/README.md)**
+
+| Mintavizsga | Technológia | Hegesztés | Anyagválasztás 1 | Anyagválasztás 2 |
+|-------------|-------------|-----------|------------------|------------------|
+| [**1.**](mintavizsgak/1-mintavizsga.md) | Kivágás/lyukasztás | Kézi ívhegesztés | Hengeres fogaskerék | Kovácssüllyeszték ⭐ |
+| [**2.**](mintavizsgak/2-mintavizsga.md) | Direkt sajtolás | MIG/MAG | Hajtórúd | Esztergakés (gyorsacél) |
+| [**3.**](mintavizsgak/3-mintavizsga.md) | Mélyhúzás | Gázhegesztés | Kúpfogaskerék | Kivágó szerszám |
+
+> 💡 A [mintavizsgák áttekintőjében](mintavizsgak/README.md) kigyűjtöttem a **visszatérő elemeket** – amik mindhárom vizsgában szerepelnek, tehát szinte biztos kérdések (nagyolvasztó-reakció, acéljelölések, átedzhetőség, az anyag–hőkezelés párosítások).
+
+---
+
 ## 📚 Hogyan használd ezt az anyagot?
 
 1. **Értsd meg a nagy képet** (ez a README + a központi ábra lentebb).
@@ -101,7 +117,8 @@ flowchart TD
 ```
 .
 ├── README.md                 ← ezt olvasod (vizsga felépítése + tudásbázis)
-├── vizsga/                   ← ⭐ a 3 vizsgarész célzott felkészítője
+├── mintavizsgak/             ← 🏆 3 teljesen kidolgozott hivatalos mintavizsga
+├── vizsga/                   ← a 3 vizsgarész célzott felkészítője
 │   ├── A-kis-kerdesek.md      (10 kis kérdés)
 │   ├── B-kifejtos-kerdesek.md (2 kifejtős + ábra)
 │   └── C-anyagvalasztas.md    (2 anyagválasztás + hőkezelési diagram)

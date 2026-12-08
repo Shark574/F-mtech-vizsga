@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="640" height="340" fill="#ffffff"/>
+  <text x="320" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Direkt (előre) sajtolás – extrudálás</text>
+
+  <!-- container (recipiens) -->
+  <rect x="120" y="90" width="330" height="120" fill="#d7d7d7" stroke="#555" stroke-width="2"/>
+  <rect x="120" y="120" width="330" height="60" fill="#ff8a3d" stroke="#c62828" stroke-width="1"/>
+  <text x="270" y="155" text-anchor="middle" font-size="12" font-weight="bold" fill="#5a1a00">tuskó (izzó fém)</text>
+  <text x="250" y="85" font-size="11" fill="#333">recipiens (tok)</text>
+
+  <!-- ram + dummy block -->
+  <rect x="40" y="130" width="70" height="40" fill="#8e8e8e" stroke="#333" stroke-width="2"/>
+  <rect x="110" y="118" width="14" height="64" fill="#6b6b6b" stroke="#333"/>
+  <text x="75" y="120" font-size="11" fill="#333" text-anchor="middle">bélyeg</text>
+  <text x="75" y="200" font-size="10" fill="#333" text-anchor="middle">(nyomólap)</text>
+  <!-- ram force arrow -->
+  <line x1="20" y1="150" x2="38" y2="150" stroke="#c62828" stroke-width="3" marker-end="url(#a2)"/>
+  <text x="15" y="140" font-size="12" fill="#c62828" font-weight="bold">F</text>
+
+  <!-- die -->
+  <rect x="450" y="90" width="40" height="120" fill="#b0b7bd" stroke="#555" stroke-width="2"/>
+  <rect x="450" y="135" width="40" height="30" fill="#ffffff" stroke="#555"/>
+  <text x="470" y="80" font-size="11" fill="#333" text-anchor="middle">matrica</text>
+
+  <!-- extruded profile -->
+  <rect x="490" y="135" width="120" height="30" fill="#ff8a3d" stroke="#c62828" stroke-width="1"/>
+  <text x="550" y="185" font-size="11" fill="#c62828" text-anchor="middle">kész profil</text>
+
+  <!-- movement direction note -->
+  <line x1="200" y1="240" x2="260" y2="240" stroke="#1565c0" stroke-width="2" marker-end="url(#b2)"/>
+  <text x="130" y="244" font-size="11" fill="#1565c0">bélyeg mozgása</text>
+  <line x1="500" y1="240" x2="560" y2="240" stroke="#1565c0" stroke-width="2" marker-end="url(#b2)"/>
+  <text x="430" y="244" font-size="11" fill="#1565c0">anyag kilép</text>
+
+  <text x="320" y="290" text-anchor="middle" font-size="12" fill="#555">A bélyeg és a kilépő anyag AZONOS irányba mozog → nagy súrlódás a tok falán.</text>
+  <text x="320" y="310" text-anchor="middle" font-size="11" fill="#999">(Indirekt sajtolásnál a matrica jön a tuskó felé, a tuskó nem mozog a falhoz képest → kisebb súrlódás.)</text>
+
+  <defs>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#c62828"/></marker>
+    <marker id="b2" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#1565c0"/></marker>
+  </defs>
+</svg>

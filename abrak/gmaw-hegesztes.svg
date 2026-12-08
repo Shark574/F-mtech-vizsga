@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="620" height="440" fill="#ffffff"/>
+  <text x="310" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Védőgázos fogyóelektródás ívhegesztés (MIG/MAG, GMAW)</text>
+
+  <!-- torch body -->
+  <rect x="250" y="55" width="120" height="40" rx="6" fill="#b0b7bd" stroke="#555" stroke-width="1.5"/>
+  <text x="378" y="80" font-size="11" fill="#333">hegesztőpisztoly</text>
+
+  <!-- contact tip -->
+  <polygon points="285,95 335,95 320,130 300,130" fill="#c69a4b" stroke="#7a5a1e" stroke-width="1.5"/>
+  <text x="340" y="118" font-size="10" fill="#7a5a1e">áramátadó</text>
+
+  <!-- nozzle -->
+  <polygon points="270,95 350,95 335,145 285,145" fill="none" stroke="#1565c0" stroke-width="2"/>
+  <text x="200" y="120" font-size="11" fill="#1565c0" text-anchor="end">gázfúvóka</text>
+
+  <!-- wire electrode -->
+  <line x1="310" y1="95" x2="310" y2="175" stroke="#8e5a2b" stroke-width="3"/>
+  <text x="318" y="165" font-size="11" fill="#8e5a2b">huzalelektróda</text>
+  <text x="318" y="150" font-size="10" fill="#8e5a2b">(folyamatosan adagolt)</text>
+
+  <!-- shielding gas arrows -->
+  <line x1="285" y1="140" x2="292" y2="175" stroke="#2e7d32" stroke-width="1.5" marker-end="url(#g)"/>
+  <line x1="335" y1="140" x2="328" y2="175" stroke="#2e7d32" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="380" y="160" font-size="11" fill="#2e7d32">védőgáz (Ar/CO₂)</text>
+
+  <!-- arc -->
+  <path d="M305,178 Q310,188 315,178" fill="none" stroke="#c62828" stroke-width="2"/>
+  <path d="M300,182 Q310,196 320,182" fill="none" stroke="#c62828" stroke-width="2"/>
+  <text x="325" y="195" font-size="11" fill="#c62828">ív</text>
+
+  <!-- workpiece -->
+  <rect x="120" y="200" width="380" height="45" fill="#9aa1a7" stroke="#555" stroke-width="1.5"/>
+  <text x="130" y="265" font-size="11" fill="#333">munkadarab (alapanyag)</text>
+
+  <!-- weld pool -->
+  <ellipse cx="310" cy="200" rx="40" ry="14" fill="#ff8a3d" stroke="#c62828" stroke-width="1.5"/>
+  <text x="360" y="205" font-size="11" fill="#c62828">ömledék (varrat)</text>
+
+  <!-- power source -->
+  <rect x="60" y="300" width="130" height="80" rx="6" fill="none" stroke="#1565c0" stroke-width="2"/>
+  <text x="125" y="330" text-anchor="middle" font-size="12" fill="#1565c0">áramforrás</text>
+  <text x="125" y="348" text-anchor="middle" font-size="10" fill="#1565c0">kis U, nagy I</text>
+  <text x="125" y="363" text-anchor="middle" font-size="10" fill="#1565c0">(egyenáram, DC)</text>
+  <line x1="190" y1="330" x2="310" y2="330" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="310" y1="330" x2="310" y2="95" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="190" y1="360" x2="430" y2="360" stroke="#1565c0" stroke-width="1.5"/>
+  <line x1="430" y1="360" x2="430" y2="245" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+  <text x="310" y="415" text-anchor="middle" font-size="11" fill="#555">MIG = inert gáz (Ar/He) · MAG = aktív gáz (CO₂ / keverék)</text>
+
+  <defs>
+    <marker id="g" markerWidth="8" markerHeight="8" refX="4" refY="5" orient="auto">
+      <path d="M0,0 L4,6 L8,0 Z" fill="#2e7d32"/>
+    </marker>
+  </defs>
+</svg>

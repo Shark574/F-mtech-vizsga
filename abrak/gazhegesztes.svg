@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 360" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="620" height="360" fill="#ffffff"/>
+  <text x="310" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#1a1a1a">Láng- (gáz-) hegesztés (oxiacetilén)</text>
+
+  <!-- torch -->
+  <rect x="60" y="90" width="150" height="26" rx="6" fill="#b0b7bd" stroke="#555" stroke-width="1.5"/>
+  <polygon points="210,90 250,98 250,108 210,116" fill="#8e8e8e" stroke="#555"/>
+  <text x="90" y="82" font-size="11" fill="#333">hegesztőpisztoly</text>
+  <text x="60" y="140" font-size="10" fill="#333">O₂ + C₂H₂ (acetilén)</text>
+
+  <!-- flame -->
+  <path d="M250,103 Q300,90 330,103 Q300,116 250,103" fill="#1565c0" opacity="0.6"/>
+  <ellipse cx="300" cy="103" rx="18" ry="7" fill="#fff" stroke="#1565c0"/>
+  <text x="300" y="80" font-size="10" fill="#1565c0" text-anchor="middle">lángkúp (~3200 °C)</text>
+  <text x="360" y="103" font-size="11" fill="#1565c0">láng</text>
+
+  <!-- filler rod -->
+  <line x1="420" y1="60" x2="345" y2="118" stroke="#8e5a2b" stroke-width="3"/>
+  <text x="425" y="58" font-size="11" fill="#8e5a2b">hozaganyag (pálca)</text>
+
+  <!-- workpiece -->
+  <rect x="200" y="130" width="360" height="40" fill="#9aa1a7" stroke="#555" stroke-width="1.5"/>
+  <ellipse cx="335" cy="130" rx="26" ry="9" fill="#ff8a3d" stroke="#c62828" stroke-width="1.5"/>
+  <text x="400" y="128" font-size="11" fill="#c62828">ömledék (varrat)</text>
+  <text x="220" y="190" font-size="11" fill="#333">munkadarab</text>
+
+  <!-- balra / jobbra note -->
+  <text x="310" y="235" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">Balra és jobbra hegesztés</text>
+  <text x="310" y="258" text-anchor="middle" font-size="11" fill="#555">BALRA: a pisztoly a hozaganyag előtt halad (vékony lemez, ≤3 mm).</text>
+  <text x="310" y="276" text-anchor="middle" font-size="11" fill="#555">JOBBRA: a pisztoly a hozaganyag mögött halad (vastag lemez, jobb beolvadás).</text>
+
+  <!-- arrows -->
+  <line x1="150" y1="310" x2="210" y2="310" stroke="#2e7d32" stroke-width="2" marker-end="url(#a5)"/>
+  <text x="90" y="314" font-size="11" fill="#2e7d32">balra ←</text>
+  <line x1="470" y1="310" x2="410" y2="310" stroke="#8e44ad" stroke-width="2" marker-end="url(#b5)"/>
+  <text x="480" y="314" font-size="11" fill="#8e44ad">→ jobbra</text>
+
+  <defs>
+    <marker id="a5" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2e7d32"/></marker>
+    <marker id="b5" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#8e44ad"/></marker>
+  </defs>
+</svg>
