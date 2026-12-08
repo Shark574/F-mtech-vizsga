@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="680" height="460" fill="#ffffff"/>
+  <text x="340" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#1a1a1a">Hőkezelési diagram – nemesítés (edzés + megeresztés)</text>
+  <text x="340" y="47" text-anchor="middle" font-size="11" fill="#555">hőmérséklet–idő diagram (anyagválasztási feladatokhoz)</text>
+
+  <!-- axes -->
+  <line x1="70" y1="410" x2="650" y2="410" stroke="#333" stroke-width="2"/>
+  <line x1="70" y1="410" x2="70" y2="70" stroke="#333" stroke-width="2"/>
+  <text x="360" y="445" text-anchor="middle" font-size="13" fill="#333">idő (t)</text>
+  <text x="30" y="240" text-anchor="middle" font-size="13" fill="#333" transform="rotate(-90 30 240)">hőmérséklet (°C)</text>
+
+  <!-- reference temperature lines -->
+  <line x1="70" y1="130" x2="650" y2="130" stroke="#2e7d32" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="500" y="125" font-size="11" fill="#2e7d32">A₃ / A₁ (ausztenitesítés fölé, ~850–900 °C)</text>
+  <line x1="70" y1="300" x2="650" y2="300" stroke="#d08700" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="520" y="295" font-size="11" fill="#d08700">A₁ = 723 °C</text>
+  <line x1="70" y1="250" x2="650" y2="250" stroke="#8e44ad" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="430" y="245" font-size="10" fill="#8e44ad">megeresztési hőmérséklet (A₁ alatt)</text>
+
+  <!-- EDZÉS curve: heat up, hold, fast quench -->
+  <polyline points="70,410 150,130 250,130" fill="none" stroke="#c62828" stroke-width="2.5"/>
+  <!-- rapid quench (steep down) -->
+  <line x1="250" y1="130" x2="275" y2="395" stroke="#c62828" stroke-width="2.5"/>
+  <text x="150" y="120" font-size="12" fill="#c62828" font-weight="bold">hevítés + hőntartás</text>
+  <text x="160" y="150" font-size="10" fill="#c62828">(teljes ausztenitesítés)</text>
+  <!-- quench arrow label -->
+  <text x="282" y="280" font-size="12" fill="#c62828" font-weight="bold">EDZÉS</text>
+  <text x="282" y="296" font-size="10" fill="#c62828">gyors hűtés</text>
+  <text x="282" y="310" font-size="10" fill="#c62828">(víz/olaj)</text>
+  <text x="282" y="324" font-size="10" fill="#c62828">→ martenzit</text>
+
+  <!-- MEGERESZTÉS curve: heat to below A1, hold, slow cool -->
+  <polyline points="275,395 360,250 470,250" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+  <!-- slow cool -->
+  <polyline points="470,250 560,340 630,390" fill="none" stroke="#1565c0" stroke-width="2.5"/>
+  <text x="360" y="240" font-size="12" fill="#1565c0" font-weight="bold">MEGERESZTÉS</text>
+  <text x="360" y="225" font-size="10" fill="#1565c0">A₁ alá hevítés + hőntartás</text>
+  <text x="520" y="330" font-size="10" fill="#1565c0">lassú hűtés</text>
+
+  <!-- phase labels -->
+  <text x="190" y="340" font-size="10" fill="#777">ausztenit</text>
+  <text x="300" y="380" font-size="10" fill="#777">martenzit</text>
+  <text x="560" y="375" font-size="10" fill="#777">megeresztett szövet (szívós)</text>
+
+  <!-- bottom note -->
+  <text x="340" y="432" text-anchor="middle" font-size="10" fill="#999">Edzés 3 feltétele: elég C (≥~0,3%) · teljes ausztenitesítés (A₃/A₁ fölé) · kritikusnál gyorsabb hűtés</text>
+</svg>

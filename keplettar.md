@@ -46,6 +46,30 @@ $$Cr_{eq} = \%Cr + \%Mo + 1{,}5\cdot\%Si + 0{,}5\cdot\%Nb$$
 
 $$Ni_{eq} = \%Ni + 30\cdot\%C + 0{,}5\cdot\%Mn$$
 
+**Térfogatállandóság (képlékenyalakítás):**
+
+$$\varphi_1 + \varphi_2 + \varphi_3 = 0$$
+
+**Folyási feltétel (HMH, egyszerűsített):**
+
+$$\sigma_1 - \sigma_3 = \beta \cdot k_f \qquad (\beta=1 \text{ sík fesz.}, \; \beta\approx1{,}15 \text{ sík alakv.})$$
+
+**Hengerlés – behúzási feltétel:**
+
+$$\mathrm{tg}\,\alpha < \mu$$
+
+**Keményedés (diszlokációsűrűséggel):**
+
+$$\Delta\sigma = k\sqrt{\rho}$$
+
+**Szuperképlékeny folyás (sebességérzékenység):**
+
+$$\sigma = k \cdot \dot\varepsilon^{\,m} \qquad (m > 0{,}5)$$
+
+**Bélyeg kihajlási (Euler) határ:**
+
+$$F_{krit} = \frac{\pi^2 \cdot I \cdot E}{\left(\dfrac{l}{\kappa}\right)^2}$$
+
 ---
 
 ## 🧠 "Ha ezt kérdezik → ezt mondd" gyorskártyák
@@ -67,6 +91,14 @@ $$Ni_{eq} = \%Ni + 30\cdot\%C + 0{,}5\cdot\%Mn$$
 | HHÖ miért kritikus? | Beedződés (rideg martenzit) → hidegrepedés. |
 | ⭐ Ponthegesztés hol olvad? | A lemezek érintkezésénél (legnagyobb R, Q=I²Rt). |
 | ⭐ Anyagválasztás menete? | Terhelés → követelmény → anyagcsoport → technológia/hőkezelés → ellenőrzés. |
+| Meleg- vs. hidegalakítás határa? | A rekrisztallizációs hőmérséklet (T_rekriszt). |
+| Térfogat- vs. lemezalakítás? | Térfogat: vastagság változik; lemez: vastagság közel állandó. |
+| Hengerlés behúzási feltétele? | tg α < μ (a súrlódás behúzza az anyagot). |
+| Mélyhúzás 2 fő hibája? | Ráncosodás (→ ráncgátló) és fülesedés (→ anizotrópia). |
+| Mikor nem kell ráncgátló? | Vastag lemeznél, D/s < 20. |
+| Szuperképlékenység 3 feltétele? | Kis szemcse (<10 μm), kis alakváltozási sebesség, nagy m (>0,5). |
+| Alakítógépek 3 típusa? | Energia (kalapács), löket (forgattyús sajtó), erő (hidraulikus sajtó). |
+| Szálirány miért fontos? | A kovácsolt darab a szálirány mentén erősebb (nem vágja el, mint a forgácsolás). |
 
 ---
 
