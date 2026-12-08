@@ -13,17 +13,9 @@ Minden mintánál megadom: **(1) mit rajzolj**, **(2) mit írj**. A kész ábrá
 
 ### 1. Elektródás (bevont elektródás) ívhegesztés ⭐ (a tanár példája)
 
-**🖍️ Rajzold:** a munkadarabot, a bevont elektródát, köztük az **ívet**, az áramforrást (kis U, nagy I), a keletkező **varratot**, a **salakréteget** és a **védőgázburkot** a bevonat elgőzölgéséből.
+**🖍️ Rajzold:** a munkadarabot, a bevont elektródát, köztük az **ívet**, az áramforrást (kis U, nagy I), a földkábelt, és külön (nagyítva) a varrat keresztmetszetét: **varratfém (ömledék)**, **salak**, **beolvadási zóna**, **hőhatásövezet (HHÖ)**, **alapanyag**. → minta:
 
-```
-      elektróda (pálcahuzal)
-         │  ▓ ← bevonat
-         │▓▓
-         ▼
-       ~~~ív~~~   ← itt olvad meg az anyag (ömledék)
-    ═══════════════  ← varrat + salak a tetején
-    ▒▒▒ munkadarab ▒▒▒
-```
+![Kézi (bevont elektródás) ívhegesztés](../abrak/kezi-ivhegesztes.svg)
 
 **✍️ Írd le:**
 - **Ömlesztő** ívhegesztés: a villamos **ív** (az elektróda és a munkadarab között) hője megolvasztja az alapanyagot és a leolvadó elektródát → közös ömledék → **varrat**.

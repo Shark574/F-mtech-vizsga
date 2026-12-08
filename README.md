@@ -90,6 +90,7 @@ A tanár az órán kiemelte, hogy ezek **nagy valószínűséggel vizsgakérdés
 |------|-------------|
 | [Vas–szén állapotábra](abrak/vas-szen-diagram.svg) | kifejtős / alapozás |
 | [Ellenállási ponthegesztés](abrak/ellenallasi-ponthegesztes.svg) | 🅱️ kifejtős (hegesztés rajzzal) |
+| [Kézi (bevont) ívhegesztés](abrak/kezi-ivhegesztes.svg) | 🅱️ kifejtős (hegesztés rajzzal) |
 | [Hőkezelési diagram (nemesítés)](abrak/hokezelesi-diagram.svg) | 🅲 anyagválasztás (hőkezelési diagram) |
 | [Schaeffler-diagram](abrak/schaeffler-diagram.svg) | kifejtős / kis kérdés |
 | [Jominy-próba](abrak/jominy-proba.svg) | átedzhetőség |

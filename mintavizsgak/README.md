@@ -61,7 +61,7 @@ A tipikus alkatrész–anyag–hőkezelés párosítások:
 | Ábra | Hol kell? |
 |------|-----------|
 | [Kivágás / vágórés](../abrak/kivagas-vagores.svg) | 1. minta, 2. rész |
-| [Kézi ívhegesztés / ömlesztő elv](../abrak/gmaw-hegesztes.svg) | 1. minta, 3. rész |
+| [Kézi (bevont elektródás) ívhegesztés](../abrak/kezi-ivhegesztes.svg) | 1. minta + éles vizsga, 3. rész |
 | [Direkt sajtolás](../abrak/direkt-sajtolas.svg) | 2. minta, 2. rész |
 | [MIG/MAG hegesztés](../abrak/gmaw-hegesztes.svg) | 2. minta, 3. rész |
 | [Mélyhúzás](../abrak/melyhuzas.svg) | 3. minta, 2. rész |

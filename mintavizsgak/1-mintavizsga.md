@@ -126,19 +126,9 @@ A **vágórés (c)** = a bélyeg és a matrica közti **hézag** (lásd az ábr�
 
 ### 3.1 Vázlat + az eljárás és a varrat elemeinek megnevezése (9 p)
 
-```
-   áramforrás (~ / =)              elektródatartó
-      ┌─────┐                          │
-      │ U,I │━━━━━━━━━━━━━━━━━━━━━━━━━━━┥  bevont elektróda
-      └──┬──┘                          │  ▓ bevonat
-         │                             ▼
-         │                        ~~~ ív ~~~   (ömledék, salak)
-         └──── munkadarab ═══════════════════════
-```
+![Kézi (bevont elektródás) ívhegesztés](../abrak/kezi-ivhegesztes.svg)
 
-![Ellenállási... – összevetésül lásd az ömlesztő elvet](../abrak/gmaw-hegesztes.svg)
-
-**Az eljárás elemei:** áramforrás (kis U, nagy I), **elektródatartó**, **bevont (pálca)elektróda** (huzalmag + bevonat), **ív**, munkadarab, földkábel.
+**Az eljárás elemei (bal oldali ábra):** áramforrás (kis U, nagy I), **elektródatartó**, **bevont (pálca)elektróda** (huzalmag + bevonat), **ív**, munkadarab, **földkábel (testkábel)**.
 
 **A varrat részei:** **varratfém (ömledék)**, **hőhatásövezet (HHÖ)**, az **alapanyag**, a tetején a **salakréteg** (a bevonatból), és a **beolvadási zóna**.
 
