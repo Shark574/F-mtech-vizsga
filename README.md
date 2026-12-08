@@ -5,18 +5,43 @@
 
 ---
 
-## 📚 Hogyan használd ezt az anyagot?
+## 🎓 A VIZSGA FELÉPÍTÉSE (erre készülj!)
 
-1. **Először a nagy képet** értsd meg (ez a README + a diagramok).
-2. Utána témakörönként haladj a `fejezetek/` mappában lévő fájlokon.
-3. Minden fejezet végén van egy **Ellenőrző kérdések** blokk – ezekkel teszteld magad.
-4. A **tanár által kiemelt kérdéseket** külön ⭐ jelöli – ezek nagy eséllyel szerepelnek a vizsgán.
+A vizsga **három részből** áll. Minden részhez külön, célzott felkészítő anyag tartozik a `vizsga/` mappában:
 
-> 💡 **Tanulási tipp:** ne magolj, hanem *okokat* keress. A fémek technológiájában szinte minden visszavezethető a **szövetszerkezet ↔ tulajdonság ↔ technológia** háromszögre. Ha ezt a láncot érted, bármelyik kérdést le tudod vezetni.
+| Rész | Darab | Jelleg | Felkészítő |
+|------|-------|--------|------------|
+| **🅰️** | **10 kis kérdés** | 1-2 mondatos válasz (pl. *mik az edzés feltételei?*) | [A – Kis kérdések](vizsga/A-kis-kerdesek.md) |
+| **🅱️** | **2 kifejtős kérdés** | definíció + **ÁBRA rajzolása** (pl. *elektródás ívhegesztés*) | [B – Kifejtős kérdések](vizsga/B-kifejtos-kerdesek.md) |
+| **🅲** | **2 anyagválasztási feladat** | adott alkatrészhez anyag + **hőkezelési diagram** | [C – Anyagválasztás](vizsga/C-anyagvalasztas.md) |
+
+> 🔑 **Kezdd a `vizsga/` mappával!** Ott a vizsga logikája szerint van minden: mintakérdések, rajzolandó ábrák és kidolgozott anyagválasztási feladatok. A 15 részletes fejezet (`fejezetek/`) a **tudásbázis** mögötte – oda nyúlj vissza, ha egy témát mélyebben akarsz érteni.
 
 ---
 
-## 🗺️ Témakörök (tanulási sorrend)
+## 📚 Hogyan használd ezt az anyagot?
+
+1. **Értsd meg a nagy képet** (ez a README + a központi ábra lentebb).
+2. Menj végig a **három vizsgarész** felkészítőjén (`vizsga/`).
+3. Ahol elakadsz, olvasd el a megfelelő **részletes fejezetet** (`fejezetek/`).
+4. Vizsga előtt: a [képlettár](keplettar.md) + az A rész kérdései = gyors ismétlés.
+
+> 💡 **Tanulási tipp:** ne magolj, hanem *okokat* keress. Szinte minden visszavezethető a **szövetszerkezet ↔ tulajdonság ↔ technológia** háromszögre. Ha ezt a láncot érted, bármelyik kérdést le tudod vezetni.
+
+---
+
+## ⭐ A tanár által kiemelt vizsgakérdések (KÖTELEZŐ!)
+
+A tanár az órán kiemelte, hogy ezek **nagy valószínűséggel vizsgakérdések**:
+
+1. **Edzés feltételei** (🅰️ kis kérdés) → [3. fejezet](fejezetek/03-hokezelesek.md#-edzes-feltetelei-tanar-altal-kiemelt-kerdes)
+2. **Schaeffler-diagram** → [5. fejezet](fejezetek/05-acelok-csoportositasa.md#-schaeffler-diagram-tanar-altal-kiemelt-kerdes)
+3. **Anyagválasztás menete** (🅲 feladat, pl. kovácssüllyeszték) → [11. fejezet](fejezetek/11-anyagvalasztas.md) + [C rész](vizsga/C-anyagvalasztas.md)
+4. **Alapvető hegesztések rajzzal** (🅱️ kifejtős, pl. ellenállási ponthegesztés) → [10. fejezet](fejezetek/10-hegesztes-sajtolo.md) + [B rész](vizsga/B-kifejtos-kerdesek.md)
+
+---
+
+## 🗺️ Tudásbázis – a 15 részletes fejezet
 
 | # | Fejezet | Mit tanulsz meg? |
 |---|---------|------------------|
@@ -36,16 +61,21 @@
 | 14 | [Lemezalakítás](fejezetek/14-lemezalakitas.md) | Kivágás, mélyhúzás, ráncgátló, szuperképlékenység, hidroforming |
 | 15 | [Alakítógépek](fejezetek/15-alakitogepek.md) | Energia / löket / erő karakterisztikájú gépek |
 
+➕ [**Képlettár**](keplettar.md) – képletek, kulcsszámok és "ha ezt kérdezik → ezt mondd" gyorskártyák.
+
 ---
 
-## ⭐ A tanár által kiemelt vizsgakérdések (KÖTELEZŐ!)
+## 🖍️ Rajzolandó ábrák (a B és C részhez gyakorold be!)
 
-A tanár az órán kiemelte, hogy ezek **nagy valószínűséggel vizsgakérdések**. Mindegyikhez külön, részletes levezetést találsz:
-
-1. **Edzés feltételei** → [3. fejezet](fejezetek/03-hokezelesek.md#-edzes-feltetelei-tanar-altal-kiemelt-kerdes)
-2. **Schaeffler-diagram** → [5. fejezet](fejezetek/05-acelok-csoportositasa.md#-schaeffler-diagram-tanar-altal-kiemelt-kerdes)
-3. **Anyagválasztás menete** (adott alkatrészhez, pl. kovácssüllyeszték) → [11. fejezet](fejezetek/11-anyagvalasztas.md#-az-anyagvalasztas-menete-tanar-altal-kiemelt-kerdes)
-4. **Alapvető hegesztések, esetleg rajzzal** (pl. ellenállási ponthegesztés) → [10. fejezet](fejezetek/10-hegesztes-sajtolo.md#-ellenallasi-ponthegesztes-tanar-altal-kiemelt-kerdes-rajzzal)
+| Ábra | Mikor kell? |
+|------|-------------|
+| [Vas–szén állapotábra](abrak/vas-szen-diagram.svg) | kifejtős / alapozás |
+| [Ellenállási ponthegesztés](abrak/ellenallasi-ponthegesztes.svg) | 🅱️ kifejtős (hegesztés rajzzal) |
+| [Hőkezelési diagram (nemesítés)](abrak/hokezelesi-diagram.svg) | 🅲 anyagválasztás (hőkezelési diagram) |
+| [Schaeffler-diagram](abrak/schaeffler-diagram.svg) | kifejtős / kis kérdés |
+| [Jominy-próba](abrak/jominy-proba.svg) | átedzhetőség |
+| [Grafitalakok](abrak/grafitalakok.svg) | öntöttvasak |
+| [FLD-diagram](abrak/fld-diagram.svg) | lemezalakítás |
 
 ---
 
@@ -70,10 +100,14 @@ flowchart TD
 
 ```
 .
-├── README.md                 ← ezt olvasod
-├── fejezetek/                ← a 11 témakör részletesen
+├── README.md                 ← ezt olvasod (vizsga felépítése + tudásbázis)
+├── vizsga/                   ← ⭐ a 3 vizsgarész célzott felkészítője
+│   ├── A-kis-kerdesek.md      (10 kis kérdés)
+│   ├── B-kifejtos-kerdesek.md (2 kifejtős + ábra)
+│   └── C-anyagvalasztas.md    (2 anyagválasztás + hőkezelési diagram)
+├── fejezetek/                ← a 15 témakör részletesen (tudásbázis)
 ├── abrak/                    ← saját készítésű SVG ábrák
-└── keplettar.md              ← összes képlet egy helyen (gyors ismétléshez)
+└── keplettar.md              ← képletek egy helyen (gyors ismétléshez)
 ```
 
 ---
